@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game Hub</title>
+  <style>
+    :root { --bg: #18200f; --panel: #27351f; --line: #4d6640; --text: #d7e3c4; --accent: #a3d16f; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 40px 16px;
+      background: radial-gradient(ellipse at top, #2b3a22, var(--bg) 70%);
+      color: var(--text); font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+      text-align: center;
+    }
+    h1 { color: var(--accent); letter-spacing: 1px; margin-bottom: 30px; }
+    .grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+    .card {
+      width: 220px; padding: 24px; border-radius: 14px;
+      background: var(--panel); border: 1px solid var(--line);
+      color: var(--text); text-decoration: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+      transition: transform 0.15s, background 0.15s;
+    }
+    a.card:hover { transform: translateY(-4px); background: #33462a; }
+    .card .icon { font-size: 56px; line-height: 1; }
+    .card h2 { font-size: 20px; margin: 12px 0 6px; }
+    .card p { font-size: 14px; opacity: 0.8; margin: 0; }
+    .soon { opacity: 0.45; }
+  </style>
+</head>
+<body>
+  <h1>🎮 Game Hub</h1>
+  <div class="grid">
+    <a class="card" href="chess/index.html">
+      <div class="icon">♞</div>
+      <h2>Chess vs AI</h2>
+      <p>Play a 2D chess match against the computer. Random opening, random color.</p>
+    </a>
+    <div class="card soon">
+      <div class="icon">🎲</div>
+      <h2>Coming soon</h2>
+      <p>New game is on its way.</p>
+    </div>
+    <div class="card soon">
+      <div class="icon">🧩</div>
+      <h2>Coming soon</h2>
+      <p>New game is on its way.</p>
+    </div>
+  </div>
+</body>
+</html>
